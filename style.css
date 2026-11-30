@@ -93,6 +93,7 @@ a {
     background-color:rgba(208, 213,204,100);
     justify-content: center;
     gap: 30px;
+    color: rgba(96, 76, 54, 1)
     
 
 }
@@ -296,6 +297,8 @@ a:hover {
  display: flex;
  flex-direction: row;
  text-align: right;
+ width: 1000px;
+ height: 1100px;
 }
 .bg{
    background-color: rgba(96,76,54,100);
@@ -307,6 +310,17 @@ a:hover {
     color: rgb(237,214,235);
 }
 .alignment{
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+}
+.group16{
+    width: 900px;
+    height: 1000px;
+}
+.afterdark{
+    width: 1000px;
+    height: 700px;
     display: flex;
     flex-direction: column;
     justify-content: flex-start;
