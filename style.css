@@ -1,6 +1,16 @@
 body {
+    display: flex;
+    flex-direction: column;
     font-family: "loos-condensed",sans-serif;
-    color:rgba(96, 76, 54, 1);
+    color: rgba(96, 76, 54, 1);
+    margin: 0px !important;
+}
+.pages {
+    display: flex;
+    flex-direction: column;
+    font-family: "loos-condensed",sans-serif;
+      color: rgb(237,214,235);
+    margin: 0px !important;
 }
 .header {
     /* background-color: rgb(208,213,204); */
@@ -48,7 +58,7 @@ h1{
 }
 .navbar{
     display: none;
-    background: #ff0000;
+    background: rgb(208,213,204);
     width: 100vw;
     height: 100vh;
     position: absolute;
@@ -71,7 +81,7 @@ font-size: 20px;
 }
 a {
     text-decoration: none;
-    color:rgb(208,213,204);
+    color: rgba(96, 76, 54, 1);
 }
 .smallnav {
     font-family: "loos-condensed", sans-serif;
@@ -89,7 +99,7 @@ a {
 .footer {
     width: wv;
     background-color: rgba(208, 213,204,100);
-    color:rgb(237,214,235);
+    color:rgb(96,76,54);
 }
 .headline {
     font-family: "loos-condensed", sans-serif;
@@ -168,8 +178,8 @@ a:hover {
     margin-right: auto;
 }
 .horse{
-    width: 700px;
-    height: 900px;
+    width: 1000px;
+    height: 800px;
 }
 .sticker{
     width: 700px;
@@ -230,12 +240,12 @@ a:hover {
     color:rgba(96, 76, 54, 1);
 }
 .button{
-    color: rgb(237,214,235);
+    color: rgb(208,213,204);
     background-color: rgba(208,213,204,0.4);
     text-align: center;
-    border-radius: 3rem;
-    width: 100px;
-    heigth: 300px;
+    border-radius: 100rem;
+    width: 300px;
+    heigth: 500px;
     display: flex;
     flex-direction: row;
     justify-content: center;
@@ -252,17 +262,12 @@ a:hover {
         gap: 1.5rem;
     }
     .navbar{
-        display: block;
-        background: none;
-        position: relative;
-        width: 1;
-        height: 100vh;
-        position: absolute;
-        top: 0;
-        right: 0;
-        bottom: 0;
-        left: 0;
-        z-index: 1;
+        display: flex;
+        flex-direction: row;
+        gap: 150px;
+        background: rgb(208,213,204);
+        width: 100vw;
+        height: fit-content;
    }
    .hamburger{
     display: none;
@@ -277,9 +282,6 @@ a:hover {
 .skull{
     width: 100vw;
 }
-.aboutlayout{
-    width: 100vw;
-}
 .undersec1{
     background-color: rgba(96,76,54,100);
 }
@@ -289,4 +291,23 @@ a:hover {
 .undersec3{
     background-color: rgba(96,76,54,100);
     margin-bottom: 4rem;
+}
+.group13{
+ display: flex;
+ flex-direction: row;
+ text-align: right;
+}
+.bg{
+   background-color: rgba(96,76,54,100);
+   width: 100vw;
+   flex-direction: row;
+}
+.bodycolor{
+    background-color: rgb(208,213,204);
+    color: rgb(237,214,235);
+}
+.alignment{
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
 }
