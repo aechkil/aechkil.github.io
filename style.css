@@ -297,8 +297,8 @@ a:hover {
  display: flex;
  flex-direction: row;
  text-align: right;
- width: 1000px;
- height: 1100px;
+ width: 900px;
+ height: 1000px;
 }
 .bg{
    background-color: rgba(96,76,54,100);
