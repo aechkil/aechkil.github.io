@@ -223,7 +223,7 @@ a:hover {
     text-align: center;
 }
 .hero-background{
-    background-image: url('./assets/tracks.jpg');
+    background-image: url('./assets/tracks.png');
     background-blend-mode: lighten;
     background-size: 100%;
     width: 100vw;
